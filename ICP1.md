@@ -13,11 +13,6 @@ PyCharm
 
 ### 2. Delete atleast 2 characters from input string and print the reverse of resultant string:
 
-string1 = input('Enter a string:')
-number1 = int(input('Enter number of characters to delete:'))
-string = string1[0:-number1]
-print(string[::-1])
-
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP1/Documentation/reverse.PNG?raw=true)
 
 ### 3. Program to replace each occurrence of python with Pythons:
