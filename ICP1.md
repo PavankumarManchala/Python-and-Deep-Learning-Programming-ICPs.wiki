@@ -12,10 +12,32 @@ PyCharm
 * In Python version 2 all types are ASCII, whereas in Version 3 all types are of UNICODE
 
 ### 2. Delete atleast 2 characters from input string and print the reverse of resultant string:
+
+string1 = input('Enter a string:')
+number1 = int(input('Enter number of characters to delete:'))
+string = string1[0:-number1]
+print(string[::-1])
+
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP1/Documentation/reverse.PNG?raw=true)
 
-### 3. Program to replace each occurrence of python with Pythons
+### 3. Program to replace each occurrence of python with Pythons:
+
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP1/Documentation/replace.PNG?raw=true)
 
 ### 4. Perform Arithmetic operations on user given two numbers:
+
+x = input('Enter a number:')
+y = input('Enter another number:')
+
+a = int(x)
+b = int(y)
+
+print('Addition:',a + b)
+print('Subtraction:',a-b)
+print('Multiplication:',a * b)
+print('Division:',a / b)
+print('Modulus:',a % b)
+print('Exponent:',a ** b)
+print('Floor division:',a // b)
+
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP1/Documentation/arithmeticOperations.PNG?raw=true)
