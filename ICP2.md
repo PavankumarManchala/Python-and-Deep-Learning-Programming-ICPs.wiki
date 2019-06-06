@@ -10,12 +10,14 @@ PyCharm
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP2/Documentation/lb2kg.PNG?raw=true)
 
 Output:
+
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP2/Documentation/lb2kgoutput.PNG?raw=true)
 
 ### 2. Program that returns every other char of a given string starting with first using a function named “string_alternative”:
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP2/Documentation/stringalternative.PNG?raw=true)
 
 Output:
+
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/ICP2/Documentation/stringalternativeoutput.PNG?raw=true)
 
 ### 3. Program for wordcount:
