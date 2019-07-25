@@ -46,3 +46,5 @@ It uses the test_train_split function for splitting the data and then fitting th
 
 The value of RMSE should be as minimal as possible and the value of R2 should be near to 1. The scores of the dataset given are as follows.
 ![](https://github.com/PavankumarManchala/Python-and-Deep-Learning-Programming-ICPs/blob/master/Python/Python_Lesson5/Documentation/WQ.PNG?raw=true)
+
+### **Video Explanation:**  https://drive.google.com/open?id=1Av1g5rBxYeFJfI6-BRZG9fX8l3b_euBE
